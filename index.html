@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Manager App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="nav-date"></div>
+    <div class="container">
+      <h1>Quản Lý Sản Phẩm</h1>
+
+      <!-- Form thêm sản phẩm -->
+      <form id="productForm">
+        <input type="text" id="productName" placeholder="Tên sản phẩm" />
+        <input type="number" id="productPrice" placeholder="Giá sản phẩm" />
+        <textarea id="productDesc" placeholder="Mô tả sản phẩm"></textarea>
+        <button type="submit">Thêm sản phẩm</button>
+      </form>
+
+      <!-- Tìm kiếm -->
+      <input type="text" id="searchInput" placeholder="Tìm kiếm sản phẩm..." />
+
+      <!-- Lọc -->
+      <select id="filterPrice">
+        <option value="all">Tất cả</option>
+        <option value="low">Giá < 500</option>
+        <option value="high">Giá >= 500</option>
+      </select>
+
+      <!-- Danh sách sản phẩm -->
+      <ul id="productList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
